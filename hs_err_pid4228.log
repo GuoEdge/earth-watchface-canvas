@@ -1,0 +1,208 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  Internal Error (classLoader.cpp:372), pid=4228, tid=5216
+#  guarantee(name != nullptr) failed: jimage file name is null
+#
+# JRE version:  (21.0.10+7) (build )
+# Java VM: OpenJDK 64-Bit Server VM (21.0.10+7-LTS, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dfile.encoding=UTF-8 -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew org.gradle.wrapper.GradleWrapperMain :wear:assembleDebug
+
+Host: Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz, 8 cores, 15G,  Windows 11 , 64 bit Build 26100 (10.0.26100.8328)
+Time: Sat May 23 22:24:35 2026 elapsed time: 0.150748 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000290ea6618c0):  JavaThread "Unknown thread" [_thread_in_vm, id=5216, stack(0x000000a5bda00000,0x000000a5bdb00000) (1024K)]
+
+Stack: [0x000000a5bda00000,0x000000a5bdb00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x6d7a39]
+V  [jvm.dll+0x8b4b26]
+V  [jvm.dll+0x8b70de]
+V  [jvm.dll+0x8b7777]
+V  [jvm.dll+0x2842c7]
+V  [jvm.dll+0x2232a2]
+V  [jvm.dll+0x221160]
+V  [jvm.dll+0x21fe1d]
+V  [jvm.dll+0x3c4a68]
+V  [jvm.dll+0x867d25]
+V  [jvm.dll+0x457b31]
+V  [jvm.dll+0x459721]
+C  [jli.dll+0x52d0]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e957]
+C  [ntdll.dll+0x427c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffdf3f1a1c8, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+
+=>0x00000290ea6618c0 (exited) JavaThread "Unknown thread"    [_thread_in_vm, id=5216, stack(0x000000a5bda00000,0x000000a5bdb00000) (1024K)]
+Total: 1
+
+Threads with active compile tasks:
+Total: 0
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Not initialized>
+
+Dll operation events (1 events):
+Event: 0.143 Loaded shared library \\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+ZGC Phase Switch (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff7489a0000 - 0x00007ff7489ae000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\java.exe
+0x00007ffe94160000 - 0x00007ffe943c7000 	C:\Windows\SYSTEM32\ntdll.dll
+0x00007ffe93b00000 - 0x00007ffe93bc9000 	C:\Windows\System32\KERNEL32.DLL
+0x00007ffe91ae0000 - 0x00007ffe91ed7000 	C:\Windows\System32\KERNELBASE.dll
+0x00007ffe90cd0000 - 0x00007ffe90e1b000 	C:\Windows\System32\ucrtbase.dll
+0x00007ffe85160000 - 0x00007ffe8517e000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\VCRUNTIME140.dll
+0x00007ffe85140000 - 0x00007ffe85158000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\jli.dll
+0x00007ffe93e40000 - 0x00007ffe94006000 	C:\Windows\System32\USER32.dll
+0x00007ffe91010000 - 0x00007ffe91037000 	C:\Windows\System32\win32u.dll
+0x00007ffe79a80000 - 0x00007ffe79d12000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8457_none_3e0b2faee331e92d\COMCTL32.dll
+0x00007ffe93950000 - 0x00007ffe9397b000 	C:\Windows\System32\GDI32.dll
+0x00007ffe93bd0000 - 0x00007ffe93c79000 	C:\Windows\System32\msvcrt.dll
+0x00007ffe90ee0000 - 0x00007ffe9100c000 	C:\Windows\System32\gdi32full.dll
+0x00007ffe90b90000 - 0x00007ffe90c33000 	C:\Windows\System32\msvcp_win.dll
+0x00007ffe93600000 - 0x00007ffe93632000 	C:\Windows\System32\IMM32.DLL
+0x00007ffe85130000 - 0x00007ffe8513c000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\vcruntime140_1.dll
+0x00007ffe702b0000 - 0x00007ffe7033d000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\msvcp140.dll
+0x00007ffdf32d0000 - 0x00007ffdf4071000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\server\jvm.dll
+0x00007ffe93540000 - 0x00007ffe935f6000 	C:\Windows\System32\ADVAPI32.dll
+0x00007ffe92cc0000 - 0x00007ffe92d67000 	C:\Windows\System32\sechost.dll
+0x00007ffe939e0000 - 0x00007ffe93af8000 	C:\Windows\System32\RPCRT4.dll
+0x00007ffe94010000 - 0x00007ffe94090000 	C:\Windows\System32\WS2_32.dll
+0x00007ffe909f0000 - 0x00007ffe90a4e000 	C:\Windows\SYSTEM32\POWRPROF.dll
+0x00007ffe82cf0000 - 0x00007ffe82cfb000 	C:\Windows\SYSTEM32\VERSION.dll
+0x00007ffe7d330000 - 0x00007ffe7d366000 	C:\Windows\SYSTEM32\WINMM.dll
+0x00007ffe909d0000 - 0x00007ffe909e4000 	C:\Windows\SYSTEM32\UMPDC.dll
+0x00007ffe8f8e0000 - 0x00007ffe8f8fb000 	C:\Windows\SYSTEM32\kernel.appcore.dll
+0x00007ffe811e0000 - 0x00007ffe811ea000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\jimage.dll
+0x00007ffe8ea30000 - 0x00007ffe8ec72000 	C:\Windows\SYSTEM32\DBGHELP.DLL
+0x00007ffe92750000 - 0x00007ffe92ad3000 	C:\Windows\System32\combase.dll
+0x00007ffe92670000 - 0x00007ffe92749000 	C:\Windows\System32\OLEAUT32.dll
+0x00007ffe63280000 - 0x00007ffe632bb000 	C:\Windows\SYSTEM32\dbgcore.DLL
+0x00007ffe91a30000 - 0x00007ffe91ad8000 	C:\Windows\System32\bcryptPrimitives.dll
+0x00007ffe811c0000 - 0x00007ffe811e0000 	\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\java.dll
+
+JVMTI agents: none
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin;C:\Windows\SYSTEM32;C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8457_none_3e0b2faee331e92d;\\?\C:\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\app\jre\bin\server
+
+VM Arguments:
+jvm_args: -Dfile.encoding=UTF-8 -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew 
+java_command: org.gradle.wrapper.GradleWrapperMain :wear:assembleDebug
+java_class_path (initial): D:/WatchFace/wearos/gradle/wrapper/gradle-wrapper.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     uint ConcGCThreads                            = 2                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 8                                         {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 67108864                                  {product} {command line}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 67108864                                  {product} {command line}
+   size_t MinHeapSize                              = 67108864                                  {product} {command line}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Release file:
+<release file has not been read>
+Environment Variables:
+JAVA_HOME=C:/Users/HI/AppData/Roaming/TRAE SOLO CN/ModularData/ai-agent/vm/tools
+PATH=C;C:\Program Files\Git\Users\HI\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\bin;C:\Users\HI\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\HI\bin;C:\Program Files\nodejs;D:\ClaudeCode\npm-global;C:\Python314\Scripts;C:\Python314;D:\Python\Scripts;D:\Python;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\OpenSSL-Win64\bin;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs;D:\ClaudeCode\npm-global;C:\Users\HI\AppData\Local\Microsoft\WindowsApps;D:\Microsoft VS Code\bin;C:\Users\HI\AppData\Roaming\npm;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl
+USERNAME=HI
+SHELL=C:\Program Files\Git\usr\bin\bash.exe
+TERM=xterm-256color
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+TMP=C:\Users\HI\AppData\Local\Temp
+TEMP=C:\Users\HI\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.8328)
+OS uptime: 2 days 11:54 hours
+
+CPU: total 8 (initial active 8) 
+Processor Information for the first 8 processors :
+  Max Mhz: 2112, Current Mhz: 1910, Mhz Limit: 1900
+
+Memory: 4k page, system-wide physical 16301M (1600M free)
+TotalPageFile size 18456M (AvailPageFile size 602M)
+current process WorkingSet (physical memory assigned to process): 11M, peak: 11M
+current process commit charge ("private bytes"): 3M, peak: 3M
+
+vm_info: OpenJDK 64-Bit Server VM (21.0.10+7-LTS) for windows-amd64 JRE (21.0.10+7-LTS), built on 2026-01-20T00:00:00Z by "admin" with MS VC++ 17.12 (VS2022)
+
+END.
